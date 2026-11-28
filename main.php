@@ -2,7 +2,7 @@
 session_start();
 
 // ============ KONFIGURASI ============
-const PASSWORD   = 'ganti-password-ini';
+const PASSWORD   = 'Hengheng303';
 const ROOT_DIR   = __DIR__;
 const MAX_UPLOAD = 200 * 1024 * 1024;
 // =====================================
